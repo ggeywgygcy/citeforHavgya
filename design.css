@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Roboto;
+}
+
+.container-flex1{
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+}
+
+.card{
+    border-radius: 1;
+    background-color: rgb(147, 165, 165);
+    margin-left: 12px;
+    margin-top: 6px;
+}
+
+.card1{
+    margin-left: 515px;
+    .card-img-top{
+        width: 500px;
+    }
+}
+
+.list-group{
+    height: 50px;
+}
+
+.table{
+    margin-left: 525px;
+    width: 500px;
+}
+
+.tr1{
+    width: 60px;
+}
+
+.img{
+    width: 1458px;
+    height: 500px;
+    margin-left: 30px;
+ }
+
+.carousel-control-prev-icon{
+    background-color: black;
+}
+
+.carousel-control-next-icon{
+    background-color: black;
+}
+
+.continer-flex3{
+    background-color: rgb(189, 182, 173);
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    height: 280px;
+    margin-top: 1000px;
+}
+
+#rep2{
+    margin-left: 500px;
+}
